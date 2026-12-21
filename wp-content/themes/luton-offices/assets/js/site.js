@@ -375,5 +375,30 @@
 		if ( document.fonts && document.fonts.ready ) { document.fonts.ready.then( pinFaqMark ); }
 	}
 
+
+	/* Links to other websites (Google Maps, WhatsApp, documents) open in a new tab, so the
+	   visitor keeps their place here; links within this site stay in the same tab. Done on
+	   click as well, so links added later (e.g. the map's credit line) behave the same. */
+	function isOutside( a ) {
+		if ( ! a || ! a.href || a.hasAttribute( 'download' ) ) return false;
+		var u;
+		try { u = new URL( a.href, location.href ); } catch ( err ) { return false; }
+		return ( u.protocol === 'http:' || u.protocol === 'https:' ) && u.host !== location.host;
+	}
+	function markOutside( a ) {
+		a.target = '_blank';
+		var rel = ( a.getAttribute( 'rel' ) || '' ).split( /\s+/ ).filter( Boolean );
+		[ 'noopener', 'noreferrer' ].forEach( function ( r ) { if ( rel.indexOf( r ) < 0 ) rel.push( r ); } );
+		a.setAttribute( 'rel', rel.join( ' ' ) );
+	}
+	Array.prototype.forEach.call( document.querySelectorAll( 'a[href]' ), function ( a ) {
+		if ( isOutside( a ) ) markOutside( a );
+		else if ( a.target === '_blank' ) a.removeAttribute( 'target' ); // own pages never open a new tab
+	} );
+	document.addEventListener( 'click', function ( e ) {
+		var a = e.target.closest && e.target.closest( 'a[href]' );
+		if ( a && isOutside( a ) && a.target !== '_blank' ) markOutside( a );
+	}, true );
+
 	onScroll();
 }() );
