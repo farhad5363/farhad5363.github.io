@@ -30,6 +30,14 @@
 	function run() {
 	if ( ! window.L ) return;
 	Array.prototype.forEach.call( document.querySelectorAll( '.lo-birdmap' ), function ( el ) {
+		// Build the map, and fetch its tiles, only when it is about to scroll into view.
+		if ( ! ( 'IntersectionObserver' in window ) ) { setup( el ); return; }
+		var near = new IntersectionObserver( function ( entries ) {
+			if ( entries.some( function ( e ) { return e.isIntersecting; } ) ) { near.disconnect(); setup( el ); }
+		}, { rootMargin: '300px 0px' } );
+		near.observe( el );
+	} );
+	function setup( el ) {
 		var focusId = el.getAttribute( 'data-focus' ) || '';
 		var focus = PLACES.filter( function ( p ) { return p.id === focusId; } )[ 0 ];
 		var small = el.clientWidth < 600;
@@ -115,6 +123,6 @@
 			} );
 		}, { threshold: [ 0, 0.35 ] } );
 		io.observe( el );
-	} );
+	}
 	}
 }() );

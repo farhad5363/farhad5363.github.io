@@ -235,7 +235,7 @@ html { scroll-behavior: smooth; }
 		linear-gradient(90deg, rgb(7 11 23 / 97%) 0%, rgb(7 11 23 / 92%) 34%, rgb(7 11 23 / 70%) 52%, rgb(7 11 23 / 30%) 76%, rgb(7 11 23 / 45%) 100%), /* darker behind the text; the wall sign stays lit */
 		linear-gradient(0deg, rgb(7 11 23 / 97%) 0%, rgb(7 11 23 / 0%) 48%),
 		linear-gradient(180deg, rgb(7 11 23 / 60%) 0%, rgb(7 11 23 / 0%) 24%),
-		url("../img/cine-office.jpg?v=clean1") 62% 45% / cover no-repeat;
+		url("../img/cine-office.jpg?v=2") 62% 45% / cover no-repeat;
 	transform-origin: 62% 45%;
 }
 /* Opening shot: the camera pushes in from 1.12 to 1.0 and stops within 5 s (WCAG 2.2.2).
@@ -387,7 +387,7 @@ html { scroll-behavior: smooth; }
 	background:
 		linear-gradient(90deg, rgb(7 11 23 / 96%) 0%, rgb(7 11 23 / 84%) 45%, rgb(7 11 23 / 55%) 100%),
 		linear-gradient(0deg, var(--lo-ink) 0%, rgb(7 11 23 / 0%) 60%),
-		url("../img/cine-desk.jpg?v=clean1") 70% 92% / cover no-repeat;
+		url("../img/cine-desk.jpg?v=2") 70% 92% / cover no-repeat;
 }
 @media (prefers-reduced-motion: no-preference) {
 	.lo-page-hero::before { animation: lo-settle 2.2s var(--lo-ease) both; }
@@ -932,7 +932,7 @@ html { scroll-behavior: smooth; }
 	content: "";
 	position: absolute;
 	inset: -10% -9%; /* extra width for the sideways drift */
-	background: url("../img/cine-wall.jpg?v=1") 50% 35% / cover no-repeat; /* taller, wider view so the wall logo shows */
+	background: url("../img/cine-wall.jpg?v=2") 50% 35% / cover no-repeat; /* taller, wider view so the wall logo shows */
 	transform: translate3d(0, var(--lo-par, 0px), 0); /* scroll parallax (cinema.js) */
 	scale: 1.02;
 }
@@ -1015,7 +1015,7 @@ html { scroll-behavior: smooth; }
 	background:
 		radial-gradient(ellipse at center, rgb(7 11 23 / 55%) 0%, rgb(7 11 23 / 92%) 72%),
 		linear-gradient(0deg, rgb(7 11 23 / 85%), rgb(7 11 23 / 35%)),
-		url("../img/cine-skyline.jpg") 50% 50% / cover no-repeat;
+		url("../img/cine-skyline.jpg?v=2") 50% 50% / cover no-repeat;
 	transform: translate3d(0, var(--lo-par, 0px), 0) scale(1.08);
 }
 .lo-cta > * { width: 100%; max-width: 900px !important; }
@@ -1338,7 +1338,7 @@ body:not(.transparent-header) .site-header .site-header-row-container-inner { ba
 	.lo-hero::before {
 		background:
 			linear-gradient(0deg, rgb(7 11 23 / 97%) 18%, rgb(7 11 23 / 82%) 62%, rgb(7 11 23 / 68%) 100%),
-			url("../img/cine-office.jpg?v=clean1") 62% 45% / cover no-repeat;
+			url("../img/cine-office.jpg?v=2") 62% 45% / cover no-repeat;
 	}
 	.lo-frame, .wp-block-image.lo-frame-photo { aspect-ratio: 4 / 3; }
 	.lo-loc-list .lo-loc-row { grid-template-columns: 2.75rem minmax(0, 1fr); padding: 1.5rem 0; gap: 0.35rem 1rem; }
@@ -1553,7 +1553,7 @@ body:not(.transparent-header) .site-header .site-header-row-container-inner { ba
 	content: "";
 	position: absolute;
 	inset: -12% 0;
-	background: url("../img/cine-wall.jpg?v=1") 50% 22% / cover no-repeat;
+	background: url("../img/cine-wall.jpg?v=2") 50% 22% / cover no-repeat;
 	transform: translate3d(0, var(--lo-par, 0px), 0) scale(1.04);
 }
 .entry-content .lo-intro-card p {
@@ -1891,7 +1891,7 @@ body:not(.transparent-header) .site-header .site-header-row-container-inner { ba
 	width: min(36rem, 95%);
 	aspect-ratio: 361 / 326;
 	translate: -50% -50%;
-	background: url("../img/logo-mark.png?v=1") center / contain no-repeat;
+	background: url("../img/logo-mark.png?v=2") center / contain no-repeat;
 	opacity: 0.35;
 	filter: drop-shadow(0 30px 60px rgb(184 137 63 / 35%));
 	pointer-events: none;
@@ -1917,7 +1917,7 @@ body:not(.transparent-header) .site-header .site-header-row-container-inner { ba
 		top: calc(100% + 2.5rem);
 		width: min(20rem, 85%);
 		aspect-ratio: 361 / 326;
-		background: url("../img/logo-mark.png?v=1") center / contain no-repeat;
+		background: url("../img/logo-mark.png?v=2") center / contain no-repeat;
 		rotate: -14deg;
 		opacity: 0.28;
 		filter: brightness(1.15) saturate(0.85) drop-shadow(0 24px 40px rgb(184 137 63 / 30%));
@@ -1971,7 +1971,7 @@ body:not(.transparent-header) .site-header .site-header-row-container-inner { ba
 	content: ""; position: absolute; z-index: -1;
 	right: -3.5rem; top: -4rem;
 	width: clamp(9rem, 18vw, 15rem); aspect-ratio: 361 / 326;
-	background: url("../img/logo-mark.png?v=1") center / contain no-repeat;
+	background: url("../img/logo-mark.png?v=2") center / contain no-repeat;
 	rotate: 12deg;
 	opacity: 0.5;
 	filter: drop-shadow(0 20px 40px rgb(214 179 111 / 35%));
@@ -2329,7 +2329,7 @@ body:not(.transparent-header) .site-header .site-header-row-container-inner { ba
 }
 .lo-frame-about::before {
 	content: ""; position: absolute; inset: -10% 0;
-	background: url("../img/cine-office.jpg?v=clean1") 62% 30% / cover no-repeat;
+	background: url("../img/cine-office.jpg?v=2") 62% 30% / cover no-repeat;
 	transform: translate3d(0, var(--lo-par, 0px), 0) scale(1.04);
 }
 .lo-frame-about::after {
@@ -2352,7 +2352,7 @@ body:not(.transparent-header) .site-header .site-header-row-container-inner { ba
 }
 .entry-content .lo-terms-card h2 { margin-top: 0; }
 .entry-content .lo-terms-card p:last-child { margin-bottom: 0; }
-.lo-frame-about::before { background: url("../img/cine-wall.jpg?v=1") 50% 24% / cover no-repeat; }
+.lo-frame-about::before { background: url("../img/cine-wall.jpg?v=2") 50% 24% / cover no-repeat; }
 
 /* Short page heroes (About, Contact): heading sits higher, near the middle, instead of at the bottom */
 .lo-page-hero.lo-hero-short {
@@ -2537,7 +2537,7 @@ body:not(.transparent-header) .site-header .site-header-row-container-inner { ba
 	content: ""; position: absolute; z-index: -1;
 	width: min(30rem, 32vw); aspect-ratio: 361 / 326;
 	left: max(1rem, calc(50% - 46rem)); top: 50%;
-	background: url("../img/logo-mark.png") center / contain no-repeat;
+	background: url("../img/logo-mark.png?v=2") center / contain no-repeat;
 	transform: translateY(-50%) rotate(-14deg);
 	opacity: 0.12;
 	pointer-events: none;
@@ -2659,3 +2659,25 @@ body:not(.transparent-header) .site-header .site-header-row-container-inner { ba
 .lo-birdmap .lo-pin-label b { color: var(--lo-ink); }
 .lo-birdmap .lo-pin-label small { color: rgb(7 11 23 / 72%); }
 .lo-birdmap .leaflet-marker-icon.lo-pin:hover .lo-pin-label { border-color: #fff; }
+
+/* ---------- Performance: paint the opening shot at once ----------
+   The hero photo and the intro line used to start fully transparent, so browsers (and
+   Lighthouse) only counted them as shown once the fade finished. They now start dimmed
+   rather than invisible: the same push-in and rise, but the main content is on screen
+   from the first frame. */
+@keyframes lo-push-in {
+	0%   { transform: translateX(-3%) scale(1.12); opacity: 0.35; }
+	22%  { opacity: 1; }
+	100% { transform: translateX(0) scale(1); opacity: 1; }
+}
+@keyframes lo-settle {
+	from { transform: scale(1.12); opacity: 0.35; }
+	to   { transform: scale(1.04); opacity: 1; }
+}
+@keyframes lo-rise-lead {
+	from { opacity: 0.35; transform: translateY(24px); }
+	to   { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+	.lo-hero > .wp-block-group__inner-container { animation-name: lo-rise-lead; }
+}
