@@ -2681,3 +2681,23 @@ body:not(.transparent-header) .site-header .site-header-row-container-inner { ba
 @media (prefers-reduced-motion: no-preference) {
 	.lo-hero > .wp-block-group__inner-container { animation-name: lo-rise-lead; }
 }
+
+/* ---------- Phones: let the hero photo show through on the right ----------
+   The left side stays dark behind the headline; the shade lifts towards the right
+   so the office photo is visible. A soft shadow keeps text that runs right legible. */
+@media (max-width: 781px) {
+	.lo-hero::before {
+		background:
+			linear-gradient(90deg, rgb(7 11 23 / 86%) 0%, rgb(7 11 23 / 66%) 55%, rgb(7 11 23 / 34%) 100%),
+			linear-gradient(0deg, rgb(7 11 23 / 92%) 0%, rgb(7 11 23 / 0%) 42%),
+			linear-gradient(180deg, rgb(7 11 23 / 55%) 0%, rgb(7 11 23 / 0%) 22%),
+			url("../img/cine-office.jpg?v=2") 62% 45% / cover no-repeat;
+	}
+	.lo-page-hero::before {
+		background:
+			linear-gradient(90deg, rgb(7 11 23 / 80%) 0%, rgb(7 11 23 / 48%) 55%, rgb(7 11 23 / 12%) 100%),
+			linear-gradient(0deg, var(--lo-ink) 0%, rgb(7 11 23 / 0%) 38%),
+			url("../img/cine-desk.jpg?v=2") 70% 92% / cover no-repeat;
+	}
+	:is(.lo-hero, .lo-page-hero) :is(h1, p) { text-shadow: 0 1px 14px rgb(7 11 23 / 55%); }
+}
